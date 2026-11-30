@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "captured_at": "2026-11-23T18:03:04+00:00",
+  "captured_at": "2026-11-30T19:07:32+00:00",
   "privacy": "Public WordPress.org and GitHub repository data only; no WordPress visitor or site-owner data collected.",
   "wordpress_org": {
     "version": "2.4.1",
@@ -21,15 +21,15 @@
     "open_issues_search": 16,
     "open_prs_search": 15,
     "updated_at": "2026-11-12T08:05:55Z",
-    "pushed_at": "2026-11-23T07:29:50Z",
+    "pushed_at": "2026-11-30T08:10:08Z",
     "latest_release": "v2.4.1",
     "latest_release_at": "2026-10-03T09:54:09Z",
     "release_count_recent": 10,
     "release_gap_days_median": 5.91,
-    "traffic_views_14d": 15,
-    "traffic_view_uniques_14d": 3,
-    "traffic_clones_14d": 1307,
-    "traffic_clone_uniques_14d": 111
+    "traffic_views_14d": 22,
+    "traffic_view_uniques_14d": 10,
+    "traffic_clones_14d": 1405,
+    "traffic_clone_uniques_14d": 174
   },
   "coverage": {
     "features": {

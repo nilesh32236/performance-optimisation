@@ -1,6 +1,6 @@
 # Phase G — Measurement & Growth Monitoring
 
-Captured: `2026-11-23T18:03:04+00:00`
+Captured: `2026-11-30T19:07:32+00:00`
 
 This report uses public WordPress.org and GitHub repository metadata. It does not collect WordPress visitors, site-owner settings, cookies, or private application traffic.
 
@@ -19,10 +19,10 @@ This report uses public WordPress.org and GitHub repository metadata. It does no
 | GitHub forks | 0 | 0 | +0 |
 | GitHub open issues | 16 | 16 | +0 |
 | GitHub open PRs | 15 | 15 | +0 |
-| GitHub 14-day views | 15 | 4 | +11 |
-| GitHub 14-day view uniques | 3 | 3 | +0 |
-| GitHub 14-day clones | 1307 | 486 | +821 |
-| GitHub 14-day clone uniques | 111 | 241 | -130 |
+| GitHub 14-day views | 22 | 15 | +7 |
+| GitHub 14-day view uniques | 10 | 3 | +7 |
+| GitHub 14-day clones | 1405 | 1307 | +98 |
+| GitHub 14-day clone uniques | 174 | 111 | +63 |
 
 ## Operational metrics
 
