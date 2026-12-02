@@ -1,7 +1,7 @@
 # Free model registry
 
-Last successful discovery: `2026-12-01T01:54:39.738Z`
-Last attempt: `2026-12-01T01:54:39.738Z`
+Last successful discovery: `2026-12-02T10:46:56.983Z`
+Last attempt: `2026-12-02T10:46:56.983Z`
 Champion: `opencode/muse-spark-1.3-contributor-free`
 
 Only models with positive zero-price evidence and a catalog free label appear in the candidate pool. Catalog presence does not establish health or coding quality.
@@ -16,14 +16,14 @@ Only models with positive zero-price evidence and a catalog free label appear in
 | `opencode/exo-free` | 1048576 | 131072 | yes | yes | catalog_visible |
 | `opencode/fledge-alpha-free` | 1048576 | 131072 | yes | yes | catalog_visible |
 | `opencode/flint-40b-free` | 262144 | 65536 | yes | no | catalog_visible |
-| `opencode/glm-4.7-free` | 204800 | 131072 | yes | no | catalog_visible |
-| `opencode/glm-5-free` | 204800 | 131072 | yes | no | catalog_visible |
+| `opencode/glm-4.7-free` | 202752 | 131072 | yes | no | catalog_visible |
+| `opencode/glm-5-free` | 202752 | 131072 | yes | no | catalog_visible |
 | `opencode/glm-5.3-flash-free` | 200000 | 32000 | yes | yes | catalog_visible |
 | `opencode/hy3-free` | 190000 | 64000 | yes | no | catalog_visible |
 | `opencode/hy3-preview-free` | 256000 | 64000 | yes | no | catalog_visible |
 | `opencode/hy4-flash-free` | 1048576 | 65536 | yes | yes | catalog_visible |
 | `opencode/iceman-free` | 262144 | 131072 | yes | no | catalog_visible |
-| `opencode/inkling-2-small-free` | 1048576 | 131072 | yes | yes | catalog_visible |
+| `opencode/inkling-2-small-free` | 1048576 | 262144 | yes | yes | catalog_visible |
 | `opencode/kimi-k2.5-free` | 262144 | 262144 | yes | yes | catalog_visible |
 | `opencode/laguna-s-2.1-free` | 256000 | 32000 | yes | no | catalog_visible |
 | `opencode/ling-2.6-flash-free` | 262100 | 32800 | no | no | catalog_visible |
