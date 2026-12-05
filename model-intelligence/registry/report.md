@@ -1,7 +1,7 @@
 # Free model registry
 
-Last successful discovery: `2026-12-04T13:25:47.316Z`
-Last attempt: `2026-12-04T13:25:47.316Z`
+Last successful discovery: `2026-12-05T07:38:24.539Z`
+Last attempt: `2026-12-05T07:38:24.539Z`
 Champion: `opencode/muse-spark-1.3-contributor-free`
 
 Only models with positive zero-price evidence and a catalog free label appear in the candidate pool. Catalog presence does not establish health or coding quality.
@@ -58,7 +58,9 @@ Only models with positive zero-price evidence and a catalog free label appear in
 | `opencode/seaglass-alpha-free` | 1048576 | 131072 | yes | no | catalog_visible |
 | `opencode/space-bunny-free` | 1048576 | 524288 | yes | yes | catalog_visible |
 | `opencode/step-5-preview-free` | 1000000 | 65536 | yes | yes | catalog_visible |
+| `opencode/subq-savant-1.4-free` | 4194304 | 4194304 | yes | yes | catalog_visible |
 | `opencode/tidepool-alpha-free` | 1048576 | 131072 | yes | no | catalog_visible |
+| `opencode/tinsel-alpha-free` | 1048576 | 524288 | yes | yes | catalog_visible |
 | `opencode/trinity-large-preview-free` | 131072 | 131072 | no | no | catalog_visible |
 | `opencode/x-preview-f-free` | 1000000 | 131072 | yes | yes | catalog_visible |
 
