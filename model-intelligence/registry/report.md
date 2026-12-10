@@ -1,7 +1,7 @@
 # Free model registry
 
-Last successful discovery: `2026-12-09T11:12:41.170Z`
-Last attempt: `2026-12-09T11:12:41.170Z`
+Last successful discovery: `2026-12-10T02:56:42.626Z`
+Last attempt: `2026-12-10T02:56:42.626Z`
 Champion: `opencode/muse-spark-1.3-contributor-free`
 
 Only models with positive zero-price evidence and a catalog free label appear in the candidate pool. Catalog presence does not establish health or coding quality.
@@ -16,6 +16,7 @@ Only models with positive zero-price evidence and a catalog free label appear in
 | `opencode/exo-free` | 1048576 | 131072 | yes | yes | catalog_visible |
 | `opencode/fledge-alpha-free` | 1048576 | 131072 | yes | yes | catalog_visible |
 | `opencode/flint-40b-free` | 262144 | 65536 | yes | no | catalog_visible |
+| `opencode/flint-v1.1-free` | 262144 | 262144 | yes | no | catalog_visible |
 | `opencode/glm-4.7-free` | 202752 | 131072 | yes | no | catalog_visible |
 | `opencode/glm-5-free` | 202752 | 131072 | yes | no | catalog_visible |
 | `opencode/glm-5.3-flash-free` | 200000 | 32000 | yes | yes | catalog_visible |
