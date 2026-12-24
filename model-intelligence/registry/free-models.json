@@ -7,8 +7,8 @@
     "model_ref": "opencode/muse-spark-1.3-contributor-free"
   },
   "first_seen": "2026-09-25T10:50:44.322Z",
-  "last_successful_discovery": "2026-12-23T18:58:10.210Z",
-  "last_discovery_attempt": "2026-12-23T18:58:10.210Z",
+  "last_successful_discovery": "2026-12-24T05:58:13.683Z",
+  "last_discovery_attempt": "2026-12-24T05:58:13.683Z",
   "last_discovery_error": null,
   "models": [
     {
@@ -30,7 +30,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-16T16:35:33.333Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -65,7 +65,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-13T06:44:47.896Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -100,7 +100,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-04T06:11:26.682Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -135,7 +135,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -170,7 +170,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-15T16:57:11.707Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -205,7 +205,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-10T17:19:53.007Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -240,7 +240,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-10T17:19:53.007Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -275,7 +275,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-22T04:39:02.294Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -310,7 +310,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-12-10T02:56:42.626Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -345,7 +345,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -380,7 +380,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -415,7 +415,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-16T16:35:33.333Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -450,7 +450,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -485,7 +485,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -504,7 +504,7 @@
     {
       "provider": "opencode",
       "model_id": "hy4-flash-free",
-      "display_name": "Hy4 flash Free",
+      "display_name": "Hy4.1 flash Free",
       "pricing": {
         "currency": "USD",
         "input_per_million": 0,
@@ -520,7 +520,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-16T21:57:53.156Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -531,7 +531,7 @@
         "input_price": 0,
         "output_price": 0,
         "free_label": true,
-        "entry_hash": "459a06a1f9684539e4624e8dea98e5b07988b984d63870278bdac125762b5736"
+        "entry_hash": "537dc39424588e538c8563a6e9745d90838cc5bedd6727a6d70f85a035bde448"
       },
       "retired": false,
       "unavailable_since": null
@@ -555,7 +555,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-07T05:54:12.130Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -590,7 +590,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-07T05:54:12.130Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -625,7 +625,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -660,7 +660,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -695,7 +695,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -730,7 +730,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -765,7 +765,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -800,7 +800,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -835,7 +835,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-10T17:19:53.007Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -870,7 +870,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-16T16:35:33.333Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -905,7 +905,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -940,7 +940,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-09T22:17:04.396Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -975,7 +975,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-10T17:19:53.007Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1010,7 +1010,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1045,7 +1045,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1080,7 +1080,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1115,7 +1115,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1150,7 +1150,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1185,7 +1185,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1220,7 +1220,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1255,7 +1255,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1290,7 +1290,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-19T18:42:48.750Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1325,7 +1325,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-12-08T23:30:14.331Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1360,7 +1360,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1395,7 +1395,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1430,7 +1430,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1465,7 +1465,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1500,7 +1500,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1535,7 +1535,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-15T16:57:11.707Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1570,7 +1570,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1605,7 +1605,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-03T06:43:22.398Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1640,7 +1640,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1675,7 +1675,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-23T23:50:09.471Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1710,7 +1710,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1745,7 +1745,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-26T08:10:10.062Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1780,7 +1780,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1815,7 +1815,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-10-10T17:19:53.007Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1850,7 +1850,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-12-05T07:38:24.539Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1861,7 +1861,7 @@
         "input_price": 0,
         "output_price": 0,
         "free_label": true,
-        "entry_hash": "04deb97add925931432be686432c91ff9d4fcd35041d43aa1d9deec57c9d7ae6"
+        "entry_hash": "c09e4d961b945d7a65afd7e559c81e9047e965a85bfab563f7bce0f7c8d90088"
       },
       "retired": false,
       "unavailable_since": null
@@ -1885,7 +1885,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-11-19T07:18:56.548Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1920,7 +1920,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-12-05T07:38:24.539Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1955,7 +1955,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
@@ -1990,7 +1990,7 @@
       "api_protocol": "https://opencode.ai/inference/openai/v1",
       "availability": "catalog_visible",
       "first_seen": "2026-09-25T10:50:44.322Z",
-      "last_verified": "2026-12-23T18:58:10.210Z",
+      "last_verified": "2026-12-24T05:58:13.683Z",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev/api.json",
