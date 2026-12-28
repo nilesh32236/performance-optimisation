@@ -1,7 +1,7 @@
 # Free model registry
 
-Last successful discovery: `2026-12-27T18:01:07.943Z`
-Last attempt: `2026-12-27T18:01:07.943Z`
+Last successful discovery: `2026-12-28T06:16:20.564Z`
+Last attempt: `2026-12-28T06:16:20.564Z`
 Champion: `opencode/muse-spark-1.3-contributor-free`
 
 Only models with positive zero-price evidence and a catalog free label appear in the candidate pool. Catalog presence does not establish health or coding quality.
