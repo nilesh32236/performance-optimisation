@@ -1,7 +1,7 @@
 # Free model registry
 
-Last successful discovery: `2026-12-30T06:12:25.555Z`
-Last attempt: `2026-12-30T06:12:25.555Z`
+Last successful discovery: `2026-12-30T19:27:57.294Z`
+Last attempt: `2026-12-30T19:27:57.294Z`
 Champion: `opencode/muse-spark-1.3-contributor-free`
 
 Only models with positive zero-price evidence and a catalog free label appear in the candidate pool. Catalog presence does not establish health or coding quality.
@@ -11,6 +11,7 @@ Only models with positive zero-price evidence and a catalog free label appear in
 | `opencode/beam-free` | 1048576 | 131072 | yes | no | catalog_visible |
 | `opencode/cat-jam-free` | 1048576 | 131072 | yes | no | catalog_visible |
 | `opencode/crouton-alpha-free` | 1048576 | 270000 | yes | yes | catalog_visible |
+| `opencode/crux-alpha-free` | 1048576 | 131072 | yes | yes | catalog_visible |
 | `opencode/deepseek-v4-flash-free` | 200000 | 128000 | yes | no | catalog_visible |
 | `opencode/deepseek-v4.1-flash-free` | 200000 | 32000 | yes | yes | catalog_visible |
 | `opencode/exo-free` | 1048576 | 131072 | yes | yes | catalog_visible |
